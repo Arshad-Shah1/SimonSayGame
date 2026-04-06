@@ -1,0 +1,67 @@
+body{
+    text-align: center;
+    margin-top: 80px;
+}
+
+.highscore{
+    border: 5px solid darkcyan;
+    border-radius:20px;
+    height: 50px;
+    width: 50px;
+    margin: 10px;
+}
+
+h1{
+    font-size: 80px;
+}
+p{
+    padding-bottom: 20px;
+    font-size: 30px;
+}
+
+h4{
+    font-size: 30px;
+}
+
+.btn{
+    border: 10px solid black;
+    border-radius:40px;
+    height: 150px;
+    width: 150px;
+    margin: 10px;
+}
+
+.line-1{
+    display: flex;
+    margin-left: 75px;
+    justify-content: center;
+}
+
+.line-2{
+    display: flex;
+    justify-content: center;
+}
+
+.pink{
+    background-color: rgba(207, 195, 35, 0.681);
+}
+
+.red{
+    background-color: rgb(72, 145, 145);
+}
+
+.green{
+    background-color: rgb(199, 199, 160);
+}
+
+.blue{
+    background-color: rgb(186, 112, 22);
+}
+
+.flash{
+    background-color:pink;
+}
+
+.flash1{
+    background-color:blue;
+}
